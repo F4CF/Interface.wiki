@@ -4,8 +4,8 @@
 
 | Url               | Class                        | Font                        | Style  | Link|
 |-------------------|------------------------------|-----------------------------|--------|-----------------------------------------------------------------|
-| fonts_en.swf      | $MAIN_Font                   | Roboto Condensed            | Normal | [Link](https://www.google.com/fonts/specimen/Roboto)          |
-| fonts_en.swf      | $MAIN_Font_Bold              | Roboto Condensed            | Bold   | [Link](https://www.google.com/fonts/specimen/Roboto)          |
+| fonts_en.swf      | $MAIN_Font                   | Roboto Condensed            | Normal | [Link](https://www.google.com/fonts/specimen/Roboto+Condensed)          |
+| fonts_en.swf      | $MAIN_Font_Bold              | Roboto Condensed            | Bold   | [Link](https://www.google.com/fonts/specimen/Roboto+Condensed)          |
 | fonts_en.swf      | $Terminal_Font               | Share-TechMono              | Normal | [Link](https://www.google.com/fonts/specimen/Share+Tech+Mono) |
 | fonts_en.swf      | $BRODY                       | Brody                       | Bold   | [Link](http://www.urbanfonts.com/fonts/Brody.htm)              |
 | fonts_en.swf      | $HandwrittenFont             | Handwritten_Institute       | Normal | |
