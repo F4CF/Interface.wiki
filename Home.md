@@ -1,1 +1,1 @@
-Welcome to the FO4_Interface wiki!
+Welcome to the Fallout 4 Interface wiki!
