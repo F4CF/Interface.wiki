@@ -1,5 +1,9 @@
+### Warnings
+If Adobe Flash prompts with a missing font mapping when opening a flash file then install the font to your operating system.
 
-### These are the font assets used by the user interface.
+
+### Fonts
+These are the font assets used by the user interface.
 
 
 | Url               | Class                        | Font                        | Style  | Link|
