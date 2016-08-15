@@ -6,7 +6,7 @@ If Adobe Flash prompts with a missing font mapping when opening a flash file the
 These are the font assets used by the user interface.
 
 
-| Url               | Class                        | Font                        | Style  | Link|
+| SWF Url               | Class                        | Font                        | Style  | Link|
 |-------------------|------------------------------|-----------------------------|--------|-----------------------------------------------------------------|
 | fonts_en      | $MAIN_Font                   | Roboto Condensed            | Regular | [Link](https://www.google.com/fonts/specimen/Roboto+Condensed)          |
 | fonts_en      | $MAIN_Font_Bold              | Roboto Condensed            | Bold   | [Link](https://www.google.com/fonts/specimen/Roboto+Condensed)          |
