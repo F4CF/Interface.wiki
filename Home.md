@@ -7,7 +7,7 @@ The source files for this repository are edited and published with Adobe Flash C
 ___
 
 ## Getting Started
-- Install FFDEC the Free Flash Decompiler.
+- Install FFDEC the [Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler/releases/).
 - See also the [font](https://github.com/Scrivener07/FO4_Interface/wiki/Fonts) notes.
 
 ## Restore
