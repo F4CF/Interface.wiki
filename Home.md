@@ -8,7 +8,7 @@ ___
 
 ## Getting Started
 - Install FFDEC the Free Flash Decompiler.
-- See also the [font](https://github.com/Scrivener07/FO4_Interface/wiki/Fonts).
+- See also the [font](https://github.com/Scrivener07/FO4_Interface/wiki/Fonts) notes.
 
 ## Restore
 - The first time a decompiled menu is opened, flash will prompt with *The document contains one or more fonts currently not available on your system.* You should press the OK button to continue.
