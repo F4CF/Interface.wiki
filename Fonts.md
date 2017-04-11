@@ -2,6 +2,11 @@
 [[Images/Fonts/Font_Properties.png]]
 [[Images/Fonts/Font_Properties_Actionscript.png]]
 
+### Import for Runtime Sharing
+[[Images/Fonts/Import_Font_Classes.png]]
+[[Images/Fonts/Import_Font_Properties.png]]
+[[Images/Fonts/Import_Font_Properties_Actionscript.png]]
+
 ### Warnings
 * If Adobe Flash prompts with a missing font mapping when opening a flash file then install the font to your operating system.
 
