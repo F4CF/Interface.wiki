@@ -33,7 +33,7 @@ These are the font assets used by the user interface.
 | fonts_programs      | $Grognak                   | Press Start 2P            | Regular | Web |
 | fonts_programs      | $PipFallSplashScreen                   | Adventure            | Regular | Web |
 | fonts_programs      | $PipFallHUD                   | vir2L_Medium            | Regular | Web |
-
+| none      | none                   | Slate Mobile            | Regular | [Web](https://www.fonts.com/font/monotype/slate) |
 
 
 
