@@ -1,22 +1,5 @@
-### Export for Runtime Sharing
-[[Images/Fonts/Font_Properties.png]]
-[[Images/Fonts/Font_Properties_Actionscript.png]]
-
-### Import for Runtime Sharing
-[[Images/Fonts/Import_Font_Classes.png]]
-[[Images/Fonts/Import_Font_Properties.png]]
-[[Images/Fonts/Import_Font_Properties_Actionscript.png]]
-
-### Warnings
-* If Adobe Flash prompts with a missing font mapping when opening a flash file then install the font to your operating system.
-
-* The Adobe Flash output window may write the following message on publish. 
-**Fonts should be embedded for any text that may be edited at runtime, other than text with the "Use Device Fonts" setting. Use the Text > Font Embedding command to embed fonts.**
-To stop this message import or embed any fonts used in all text fields. Then point the text field fonts to font library objects.
-
 ### Fonts
 These are the font assets used by the user interface.
-
 
 | Url               | Class                        | Font                        | Style  | Link|
 |-------------------|------------------------------|-----------------------------|--------|-----------------------------------------------------------------|
@@ -36,7 +19,19 @@ These are the font assets used by the user interface.
 | none      | none                   | Slate Mobile            | Regular | [Web](https://www.fonts.com/font/monotype/slate) |
 
 
+### Warnings
+* If Adobe Flash prompts with a missing font mapping when opening a flash file then install the font to your operating system.
+* The Adobe Flash output window may write the following message on publish. 
+**Fonts should be embedded for any text that may be edited at runtime, other than text with the "Use Device Fonts" setting. Use the Text > Font Embedding command to embed fonts.**
+To stop this message import or embed any fonts used in all text fields. Then point the text field fonts to font library objects.
 
 
+### Export for Runtime Sharing
+[[Images/Fonts/Font_Properties.png]]
+[[Images/Fonts/Font_Properties_Actionscript.png]]
 
 
+### Import for Runtime Sharing
+[[Images/Fonts/Import_Font_Classes.png]]
+[[Images/Fonts/Import_Font_Properties.png]]
+[[Images/Fonts/Import_Font_Properties_Actionscript.png]]
